@@ -1,2 +1,18 @@
-mods/
+# World Data (DO NOT COMMIT THIS)
+world/
+backups/
+
+# Logs and Crash Reports
 logs/
+crash-reports/
+
+# Forge Backend and Caches
+libraries/
+.mixin.out/
+usercache.json
+
+# Ignore all stray jars in the root folder (like the Forge installer/server jar)
+/*.jar
+
+# (Optional) Exclude Playit.gg executable if you don't want it in the repo
+playit-windows.exe
