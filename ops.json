@@ -4,5 +4,17 @@
     "name": "Jinglott",
     "level": 4,
     "bypassesPlayerLimit": false
+  },
+  {
+    "uuid": "d5ce2713-2ebc-35a7-a85d-8f229733c074",
+    "name": "LucaKaneshiro",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  },
+  {
+    "uuid": "83b5c923-a630-3b9f-b3f9-cd4d3cfa2fdb",
+    "name": "Peternak_Lele",
+    "level": 4,
+    "bypassesPlayerLimit": false
   }
 ]
